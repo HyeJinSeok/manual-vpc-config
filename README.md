@@ -6,6 +6,8 @@ AWS VPC 환경에서 퍼블릭/프라이빗 서브넷을 구성하고, EC2 인�
 
 기록일: 2025.04.07
 
+<br>
+
 ## < 개요 >
 
 처음 EC2를 만들 때 가장 중요한 건 **이 인스턴스가 어떤 네트워크에 속할지**를 지정하는 것이다.
@@ -36,6 +38,8 @@ AWS VPC 환경에서 퍼블릭/프라이빗 서브넷을 구성하고, EC2 인�
 
 ## 1. VPC 만들기
 
+<br>
+
 <img src="images/vpc1.png" alt="VPC Diagram" width="700"/>
 
 • **VPC만**: 수작업 구성으로 관련된 서브넷, 라우팅 테이블, 인터넷 게이트웨이 등 만들어야 함
@@ -45,6 +49,8 @@ AWS VPC 환경에서 퍼블릭/프라이빗 서브넷을 구성하고, EC2 인�
 <br>
 
 ## 2. 서브넷 만들기
+
+<br>
 
 <img src="images/vpc2.png" alt="VPC2" width="500"/>
 
@@ -60,6 +66,8 @@ AWS VPC 환경에서 퍼블릭/프라이빗 서브넷을 구성하고, EC2 인�
 
 ## 3. IGW 만들고 VPC에 연결하기
 
+<br>
+
 <img src="images/vpc4.png" alt="VPC4" width="800"/>
 
 <img src="images/vpc5.png" alt="VPC5" width="1000"/>
@@ -74,6 +82,8 @@ AWS VPC 환경에서 퍼블릭/프라이빗 서브넷을 구성하고, EC2 인�
 
 ## 4. 라우팅 테이블 만들고 서브넷에 연결하기
 
+<br>
+
 <img src="images/vpc8.png" alt="VPC8" width="900"/>
 
 <img src="images/vpc9.png" alt="VPC9" width="900"/>
@@ -86,6 +96,8 @@ AWS VPC 환경에서 퍼블릭/프라이빗 서브넷을 구성하고, EC2 인�
 
 ## 5. NAT Gateway 만들기
 
+<br>
+
 1\. NAT 게이트웨이 생성
 
 &ensp; ∘ 서브넷 선택: 퍼블릭 서브넷 <br> &ensp; ∘ **탄력적 IP(=EIP)** 할당
@@ -97,6 +109,8 @@ AWS VPC 환경에서 퍼블릭/프라이빗 서브넷을 구성하고, EC2 인�
 <br>
 
 ## 6. EC2 보안 그룹/키 페어 만들기
+
+<br>
 
 ### < MobaXterm에서 AWS 연동시키기 >
 
@@ -115,6 +129,8 @@ AWS VPC 환경에서 퍼블릭/프라이빗 서브넷을 구성하고, EC2 인�
 <br>
 
 ## 7. EC2 인스턴스 생성 → 서브넷 선택하기
+
+<br>
 
 <img src="images/vpc11.png" alt="VPC11" width="1000"/>
 
@@ -137,6 +153,8 @@ AWS VPC 환경에서 퍼블릭/프라이빗 서브넷을 구성하고, EC2 인�
 <br>
 
 ## 🔥트러블 슈팅
+
+<br>
 
 ### < Private Subnet이 IGW에 연결되는 상황 >
 
